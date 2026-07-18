@@ -16,6 +16,24 @@
   --radius: 10px;
   --max-width: 1100px;
 }
+/* Dark theme overrides */
+:root {
+  --text:    var(--ink);
+  --bg:      var(--paper);
+  --bg-alt:  var(--paper-alt);
+  --surface: var(--white);
+  --muted:   var(--slate);
+  --border:  var(--line);
+}
+
+[data-theme="dark"] {
+  --text:    #EDEBE3;
+  --bg:      #10182B;
+  --bg-alt:  #182238;
+  --surface: #1C2438;
+  --muted:   #A6ABC0;
+  --border:  #2B3350;
+}
 
 /* Reset & base */
 
@@ -24,8 +42,8 @@
 body {
   margin: 0;
   font-family: var(--font-body);
-  color: var(--ink);
-  background-color: var(--paper);
+  color: var(--text);
+  background-color: var(--bg);
   line-height: 1.6;
 }
 
@@ -148,6 +166,18 @@ a { color: var(--gold); }
   display: block;
 }
 
+.theme-toggle {
+  background: none;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  cursor: pointer;
+  margin-left: 1.25rem;
+  font-size: 1rem;
+}
+
 .hero {
   display: grid;
   grid-template-columns: 1.3fr 1fr;
@@ -240,7 +270,7 @@ a { color: var(--gold); }
 }
 
 .alt-bg {
-  background-color: var(--paper-alt);
+  background-color: var(--bg-alt);
 }
 
 .section h2 {
@@ -260,8 +290,8 @@ a { color: var(--gold); }
 }
 
 .card {
-  background-color: var(--white);
-  border: 1px solid var(--line);
+  background-color: var(--surface); 
+  border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 1.5rem;
 }
@@ -270,18 +300,18 @@ a { color: var(--gold); }
 table {
   width: 100%;
   border-collapse: collapse;
-  background-color: var(--white);
+  background-color: var(--surface);
 }
 
 th, td {
   text-align: left;
   padding: 0.7rem 0.9rem;
-  border-bottom: 1px solid var(--line);
+  border-bottom: 1px solid var(--border);
 }
 
 .bio-data table th {
   width: 40%;
-  color: var(--slate);
+  color: var(--muted);
   font-weight: 600;
 }
 
@@ -289,10 +319,10 @@ th, td {
   margin: 1.5rem 0 0;
   padding: 1rem 1.25rem;
   border-left: 3px solid var(--gold);
-  background-color: var(--paper-alt);
+  background-color: var(--bg-alt);
   font-family: var(--font-display);
   font-style: italic;
-  color: var(--ink);
+  color: var(--text);
 }
 
 .availability-heading,
@@ -312,13 +342,13 @@ th, td {
 .table-wrap {
   overflow-x: auto;
   border-radius: var(--radius);
-  border: 1px solid var(--line);
+  border: 1px solid var(--border);
 }
 
 .table-wrap table { border: none; }
 
 /* Projects / Skills / Hobbies */
-.project-card h3 { color: var(--ink); }
+.project-card h3 { color: var(--text); }
 
 .link {
   font-weight: 600;
@@ -337,7 +367,7 @@ th, td {
 }
 
 .timeline-org {
-  color: var(--slate);
+  color: var(--muted);
   font-weight: 500;
   margin-top: -0.4rem;
 }
@@ -359,9 +389,9 @@ th, td {
 }
 
 .filter-btn {
-  background-color: var(--white);
-  border: 1px solid var(--line);
-  color: var(--ink);
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text);
   padding: 0.5em 1.1em;
   border-radius: 999px;
   font-family: var(--font-body);
@@ -380,7 +410,7 @@ th, td {
 }
 
 .tag-list.small li {
-  background-color: var(--paper-alt);
+  background-color: var(--bg-alt);
   font-size: 0.75rem;
   padding: 0.3em 0.7em;
 }
@@ -413,7 +443,7 @@ th, td {
 }
 
 .hobby-gallery figcaption {
-  color: var(--slate);
+  color: var(--muted);
   font-size: 0.9rem;
 }
 
@@ -440,6 +470,8 @@ input, textarea {
   border: 1px solid var(--line);
   border-radius: 6px;
   font-size: 1rem;
+  background-color: var(--surface); 
+  color: var(--text);
 }
 
 input:focus, textarea:focus, a:focus, button:focus {

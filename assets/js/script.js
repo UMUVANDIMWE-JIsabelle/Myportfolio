@@ -2,6 +2,28 @@
 
 document.getElementById('year').textContent = new Date().getFullYear();
 
+// Dark/Light theme toggle
+
+const themeToggle = document.getElementById('themeToggle');
+const rootEl = document.documentElement;
+
+function applyTheme(theme) {
+  rootEl.setAttribute('data-theme', theme);
+  localStorage.setItem('theme', theme);
+  if (themeToggle) themeToggle.textContent = theme === 'dark' ? '☀️' : '🌙';
+}
+
+const savedTheme = localStorage.getItem('theme')
+  || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+applyTheme(savedTheme);
+
+if (themeToggle) {
+  themeToggle.addEventListener('click', () => {
+    const next = rootEl.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    applyTheme(next);
+  });
+}
+
 // Typing effect for the hero role text
 
 const roles = [
