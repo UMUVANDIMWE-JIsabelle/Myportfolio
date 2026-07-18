@@ -10,31 +10,36 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-
+  
+  <link rel="stylesheet" href="assets/css/style.css">
   
 </head>
 <body>
 
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
+  <!--  NAVIGATION  -->
+<div class="nav-bar">
+  <div class="container header-inner">
+    <p class="eyebrow">JU</p>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="Toggle navigation menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="site-nav" id="siteNav" aria-label="Section navigation">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#hobbies">Hobbies</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</div>
+  
   <!--  HEADER  -->
   <header class="site-header" id="top">
-    <div class="container header-inner">
-      <p class="eyebrow">JU</p>
-
-      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="Toggle navigation menu">
-        <span></span><span></span><span></span>
-      </button>
-
-      <nav class="site-nav" id="siteNav" aria-label="Section navigation">
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#experience">Experience</a>
-        <a href="#projects">Projects</a>
-        <a href="#hobbies">Hobbies</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </div>
 
     <div class="container hero">
       <div class="hero-text">
@@ -89,7 +94,7 @@
               "I believe technology is most powerful when it solves real
               problems. My goal is to combine software engineering, data
               analytics, and business understanding to build solutions that
-              improve lives, strengthen organizations, and contribute to
+              improve lives, strengthen organizations' operations, and contribute to
               Africa's digital transformation."
             </blockquote>
           </div>
@@ -156,7 +161,7 @@
           </div>
         </div>
         <div class="card professional-skills">
-          <h3>Professional Skills</h3>
+          <h3>Soft Skills</h3>
           <ul class="tag-list">
             <li>Problem Solving</li>
             <li>Analytical Thinking</li>
@@ -273,7 +278,7 @@
     <!--  HOBBIES / INTERESTS -->
     <section id="hobbies" class="section alt-bg">
       <div class="container">
-        <h2><span class="section-number">06</span> Hobbies &amp; Interests</h2>
+        <h2><span class="section-number">05</span> Hobbies &amp; Interests</h2>
         <p>Outside of academics and internships, I stay curious about
           technology and enjoy staying active and connecting with people.</p>
 
@@ -283,7 +288,7 @@
             <figcaption>Playing Basketball</figcaption>
           </figure>
           <figure class="card">
-           <img src="https://media.tenor.com/nttHYxXpab8AAAAC/gitapro3-gitagita.gif" alt="J'Isabelle Listening to music">
+           <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3cWdjYTI5bXhvM3Q0eXBnMDlkeTA5b24wYTFwMDhvYmxqMHM5OWJ2cSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/axsN0Wx9AjwOJBvBLu/giphy.gif" alt="J'Isabelle Listening to music">
             <figcaption>Listening to Music</figcaption>
           </figure>
           <figure class="card">
@@ -313,7 +318,7 @@
     <!-- CONTACT  -->
     <section id="contact" class="section">
       <div class="container">
-        <h2><span class="section-number">07</span> Contact</h2>
+        <h2><span class="section-number">06</span> Contact</h2>
         <div class="grid-2">
           <div class="card">
             <h3>Let's Build Something Meaningful Together</h3>
@@ -352,10 +357,12 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <p>&copy; <span id="year"></span> J'Isabelle Umuvandimwe. </p>
-      <p class="credits">Photo credits: Tenor GIFs, Basketball sinking through the hoop (Photographer: Edouard M.)</p>
+      <p class="credits">Photo credits: GIPHY, Basketball sinking through the hoop (Photographer: Edouard M.)</p>
     </div>
     <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
   </footer>
+
+  <script src="assets/js/script.js"></script>
 
 </body>
 </html>
