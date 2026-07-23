@@ -122,6 +122,7 @@ a { color: var(--gold); }
   color: var(--white);
 }
 
+
 .nav-bar {
   position: sticky;
   top: 0;
@@ -142,9 +143,18 @@ a { color: var(--gold); }
 .eyebrow {
   text-transform: uppercase;
   letter-spacing: 0.12em;
-  font-size: 0.75rem;
+  font-size: 0.95rem;
   color: var(--gold-soft);
   margin: 0;
+}
+.site-nav {
+  margin: 0 auto;
+}
+
+.site-nav {
+  flex-grow: 0;
+  flex-basis: auto;
+  margin: 0 auto;
 }
 
 .site-nav a {
@@ -158,9 +168,10 @@ a { color: var(--gold); }
   transition: border-color 0.2s ease, color 0.2s ease;
 }
 
+
 .site-nav a:hover,
 .site-nav a:focus,
-.site-nav a.is-active {
+.site-nav a.active {
   border-color: var(--gold);
   color: var(--gold-soft);
 }
@@ -259,9 +270,6 @@ a { color: var(--gold); }
 }
 
 .hero-actions {
-  display: flex;
-  gap: 1rem;
-  flex-wrap: wrap;
   margin-top: 1.25rem;
 }
 
@@ -433,16 +441,6 @@ th, td {
 
 .professional-skills { margin-top: 1.5rem; }
 
-.filter-bar {
-  display: flex;
-  gap: 0.6rem;
-  flex-wrap: wrap;
-  margin-bottom: 2rem;
-}
-
-.filter-bar.btn-group > .filter-btn {
-  border-radius: 999px !important;
-}
 
 .filter-btn {
   background-color: var(--surface);
@@ -516,24 +514,6 @@ th, td {
   padding: 0;
 }
 
-.modal-overlay {
-  position: fixed;
-  inset: 0;
-  background: rgba(0,0,0,0.6);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 1.5rem;
-  opacity: 0;
-  visibility: hidden;
-  transition: opacity 0.2s ease, visibility 0.2s;
-  z-index: 100;
-}
-
-.modal-overlay.is-open {
-  opacity: 1;
-  visibility: visible;
-}
 
 .modal-box {
   background-color: var(--surface);
@@ -548,9 +528,6 @@ th, td {
 }
 
 .modal-close {
-  position: absolute;
-  top: 0.75rem;
-  right: 0.9rem;
   background: none;
   border: none;
   font-size: 1.5rem;
@@ -641,9 +618,6 @@ input:focus, textarea:focus, a:focus, button:focus {
 }
 
 .back-to-top {
-  position: fixed;
-  right: 1.5rem;
-  bottom: 1.5rem;
   width: 44px;
   height: 44px;
   border-radius: 50%;
@@ -663,13 +637,6 @@ input:focus, textarea:focus, a:focus, button:focus {
   opacity: 1;
   visibility: visible;
   transform: translateY(0);
-}
-
-.footer-inner {
-  display: flex;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 0.5rem;
 }
 
 .credits { color: #7D8296; }
@@ -698,9 +665,7 @@ input:focus, textarea:focus, a:focus, button:focus {
   .nav-toggle { display: flex; }
  
   .site-nav {
-    flex-direction: column;
-    width: 100%;
-    padding: 1rem 0 1.5rem;
+    flex-basis: auto;
   }
  
   .site-nav.show {

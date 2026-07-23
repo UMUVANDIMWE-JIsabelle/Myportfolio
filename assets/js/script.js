@@ -62,48 +62,7 @@ function typeLoop() {
 
   setTimeout(typeLoop, delay);
 }
-
-// Respect users who prefer reduced motion: show the first role statically
-
-if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-  if (typedEl) typedEl.textContent = roles[0];
-} else {
-  typeLoop();
-}
-
-
-// Mobile nav toggle
-
-const siteNavEl = document.getElementById('siteNav');
- 
-if (siteNavEl && window.bootstrap) {
-  const navCollapse = bootstrap.Collapse.getOrCreateInstance(siteNavEl, { toggle: false });
- 
-  siteNavEl.querySelectorAll('a').forEach(link => {
-    link.addEventListener('click', () => {
-      if (window.innerWidth <= 640) navCollapse.hide();
-    });
-  });
-}
-
-
-// Scroll-spy: highlight the current section's nav link
-
-const sections = document.querySelectorAll('main section[id]');
-const navLinks = document.querySelectorAll('.site-nav a');
-
-const spyObserver = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      const id = entry.target.getAttribute('id');
-      navLinks.forEach(link => {
-        link.classList.toggle('is-active', link.getAttribute('href') === `#${id}`);
-      });
-    }
-  });
-}, { rootMargin: '-40% 0px -50% 0px' });
-
-sections.forEach(section => spyObserver.observe(section));
+typeLoop();
 
 
 // Fade-up tags
