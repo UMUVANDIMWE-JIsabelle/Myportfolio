@@ -241,6 +241,11 @@ a { color: var(--gold); }
   transform: translateY(0);
 }
 
+.modal-box .tag-list li {
+  opacity: 1;
+  transform: none;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .tag-list li {
     opacity: 1;
