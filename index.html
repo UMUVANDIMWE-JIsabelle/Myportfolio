@@ -11,6 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
   
 </head>
@@ -19,25 +20,25 @@
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <!--  NAVIGATION  -->
-<div class="nav-bar">
-  <div class="container header-inner">
-    <p class="eyebrow">JU</p>
-
-    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="Toggle navigation menu">
-      <span></span><span></span><span></span>
-    </button>
-
-    <nav class="site-nav" id="siteNav" aria-label="Section navigation">
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#hobbies">Hobbies</a>
-      <a href="#contact">Contact</a>
-    </nav>
-     <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
-  </div>
-</div>
+  <nav class="nav-bar navbar navbar-expand-md">
+    <div class="container header-inner">
+      <a class="eyebrow navbar-brand" href="#top">JU</a>
+ 
+      <button class="nav-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#siteNav" aria-controls="siteNav" aria-expanded="false" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+ 
+      <div class="site-nav collapse navbar-collapse" id="siteNav">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#hobbies">Hobbies</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+    </div>
+  </nav>
   
   <!--  HEADER  -->
   <header class="site-header" id="top">
@@ -51,7 +52,7 @@
           better decision-making, and create meaningful impact for organizations
           and communities.
         </p>
-        <div class="hero-actions">
+        <div class="hero-actions d-flex flex-wrap gap-3">
           <a class="btn" href="assets/resume.pdf" target="_blank" rel="noopener">
             <svg class="btn-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M6 2h9l5 5v15a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1zm8 1.5V8h4.5L14 3.5zM8 13h8v1.5H8V13zm0 3h8v1.5H8V16zm0-6h4v1.5H8V10z"/></svg>
             Resume
@@ -60,7 +61,6 @@
         </div>
       </div>
       <div class="hero-image">
-       
         <img src="assets/img/profile.jpg" alt="Portrait photo of J'Isabelle Umuvandimwe" width="320" height="320">
       </div>
     </div>
@@ -72,19 +72,18 @@
     <section id="about" class="section">
       <div class="container">
         <h2><span class="section-number">01</span> About Me</h2>
-        <div class="grid-2">
-          <div class="card">
+        <div class="row g-4">
+          <div class="col-md-6">
+           <div class="card h-100">
             <p>
               I'm a Computer Science undergraduate at the African Leadership
-              College of Higher Education with hands-on experience in data
-              analytics, business process improvement, and digital solutions.
-              Through internships across legal compliance, operations, and
+              College of Higher Education. Through internships across legal compliance, operations, and
               sustainability, I've worked with cross-functional teams to
               transform data into actionable insights that support strategic
               decision-making.
             </p>
             <p>
-              I enjoy solving real-world problems using technology — whether
+              I enjoy solving real-world problems using technology - whether
               that's building dashboards, cleaning and analyzing datasets,
               automating workflows, or developing software solutions. Beyond
               technical skills, I'm passionate about leveraging technology to
@@ -98,10 +97,14 @@
               improve lives, strengthen organizations' operations, and contribute to
               Africa's digital transformation."
             </blockquote>
+           </div>
           </div>
-          <div class="card bio-data">
-            <h3>Bio-Data</h3>
-            <table>
+          
+          <div class="col-md-6">
+            <div class="card bio-data h-100">
+             <h3>Bio-Data</h3>
+
+             <table class="table">
               <caption class="sr-only">Personal bio-data table</caption>
               <tbody>
                 <tr><th scope="row">Full Name</th><td>J'Isabelle Umuvandimwe</td></tr>
@@ -119,49 +122,57 @@
               <li>Technology Consulting</li>
             </ul>
           </div>
+          </div>
         </div>
       </div>
     </section>
+          </div>
 
     <!--   SKILLS  -->
     <section id="skills" class="section alt-bg">
       <div class="container">
         <h2><span class="section-number">02</span> Skills</h2>
-        <div class="grid-3">
-          <div class="card">
-            <h3>Programming</h3>
-            <ul class="tag-list">
-              <li>Python</li>
-              <li>Java</li>
-              <li>SQL</li>
-              <li>HTML</li>
-              <li>CSS</li>
-              <li>JavaScript</li>
-            </ul>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card h-100">
+              <h3>Programming</h3>
+              <ul class="tag-list">
+                <li>Python</li>
+                <li>Java</li>
+                <li>SQL</li>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+            </div>
           </div>
-          <div class="card">
-            <h3>Data</h3>
-            <ul class="tag-list">
-              <li>Data Analysis</li>
-              <li>Data Cleaning</li>
-              <li>Microsoft Excel</li>
-              <li>Google Sheets</li>
-              <li>Power BI</li>
-              <li>Dashboard Development</li>
-              <li>Data Visualization</li>
-            </ul>
+          <div class="col-md-4">
+            <div class="card h-100">
+              <h3>Data</h3>
+              <ul class="tag-list">
+                <li>Data Analysis</li>
+                <li>Data Cleaning</li>
+                <li>Microsoft Excel</li>
+                <li>Google Sheets</li>
+                <li>Power BI</li>
+                <li>Dashboard Development</li>
+                <li>Data Visualization</li>
+              </ul>
+            </div>
           </div>
-          <div class="card">
-            <h3>Software Development</h3>
-            <ul class="tag-list">
-              <li>Object-Oriented Programming</li>
-              <li>Database Design</li>
-              <li>Git &amp; GitHub</li>
-              <li>Software Testing</li>
-            </ul>
+          <div class="col-md-4">
+            <div class="card h-100">
+              <h3>Software Development</h3>
+              <ul class="tag-list">
+                <li>Object-Oriented Programming</li>
+                <li>Database Design</li>
+                <li>Git &amp; GitHub</li>
+                <li>Software Testing</li>
+              </ul>
+            </div>
           </div>
         </div>
-        <div class="card professional-skills">
+        <div class="card professional-skills mt-4">
           <h3>Soft Skills</h3>
           <ul class="tag-list">
             <li>Problem Solving</li>
@@ -232,72 +243,85 @@
       <div class="container">
         <h2><span class="section-number">04</span> Featured Projects</h2>
 
-        <div class="filter-bar" role="group" aria-label="Filter projects by category">
+        <div class="filter-bar btn-group" role="group" aria-label="Filter projects by category">
           <button class="filter-btn is-active" data-filter="all">All</button>
           <button class="filter-btn" data-filter="data">Data Analytics</button>
           <button class="filter-btn" data-filter="software">Software</button>
         </div>
 
-        <div class="grid-3" id="projectGrid">
-          <article class="card project-card" data-category="data">
-            <h3>Labour Claims Analytics Dashboard</h3>
-            <p>Analyzed labour claims datasets to identify recurring legal
-              risks and workforce trends. Built dashboards that supported
-              strategic decisions across multiple business units.</p>
-            <ul class="tag-list small">
-              <li>Excel</li>
-              <li>Power BI</li>
-              <li>Data Analytics</li>
-            </ul>
-            <a href="#" class="link">View project →</a>
-          </article>
-          <article class="card project-card" data-category="software">
-            <h3>Inventory &amp; Sales Tracking System</h3>
-            <p>Developed a database-driven inventory management system for
-              small businesses using SQL and software engineering
-              principles.</p>
-            <ul class="tag-list small">
-              <li>SQL</li>
-              <li>MySQL</li>
-              <li>Database Design</li>
-            </ul>
-            <a href="#" class="link">View project →</a>
-          </article>
-          <article class="card project-card" data-category="software">
-            <h3>Budget Tracker</h3>
-            <p>Created a Python application that enables users to track
-              expenses and manage personal finances efficiently.</p>
-            <ul class="tag-list small">
-              <li>Python</li>
-            </ul>
-            <a href="#" class="link">View project →</a>
-          </article>
+        <div class="row g-4" id="projectGrid">
+          <div class="col-md-4">
+            <article class="card project-card h-100" data-category="data">
+              <h3>Labour Claims Analytics Dashboard</h3>
+              <p>Analyzed labour claims datasets to identify recurring legal
+                risks and workforce trends. Built dashboards that supported
+                strategic decisions across multiple business units.</p>
+              <ul class="tag-list small">
+                <li>Excel</li>
+                <li>Power BI</li>
+                <li>Data Analytics</li>
+              </ul>
+
+               <button class="link modal-trigger" data-bs-toggle="modal" data-bs-target="#projectModal" data-project="labour-claims">View project →</button>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="card project-card h-100" data-category="software">
+              <h3>Inventory &amp; Sales Tracking System</h3>
+              <p>Developed a database-driven inventory management system for
+                small businesses using SQL and software engineering
+                principles.</p>
+              <ul class="tag-list small">
+                <li>SQL</li>
+                <li>MySQL</li>
+                <li>Database Design</li>
+              </ul>
+              <button class="link modal-trigger" data-bs-toggle="modal" data-bs-target="#projectModal" data-project="inventory-system">View project →</button>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="card project-card h-100" data-category="software">
+              <h3>Budget Tracker</h3>
+              <p>Created a Python application that enables users to track
+                expenses and manage personal finances efficiently.</p>
+              <ul class="tag-list small">
+                <li>Python</li>
+              </ul>
+              <button class="link modal-trigger" data-bs-toggle="modal" data-bs-target="#projectModal" data-project="budget-tracker">View project →</button>
+            </article>
+          </div>
         </div>
       </div>
     </section>
 
     <!--  HOBBIES / INTERESTS -->
-    <section id="hobbies" class="section alt-bg">
+        <section id="hobbies" class="section alt-bg">
       <div class="container">
         <h2><span class="section-number">05</span> Hobbies &amp; Interests</h2>
         <p>Outside of academics and internships, I stay curious about
-          technology and enjoy staying active and connecting with people.</p>
+          technology and enjoy chillaxing, staying active and connecting with people.</p>
 
-        <div class="grid-3 hobby-gallery">
-          <figure class="card">
-            <img src="assets/img/basketball.jpg" alt="J'Isabelle playing basketball">
-            <figcaption>Playing Basketball</figcaption>
-          </figure>
-          <figure class="card">
-           <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3cWdjYTI5bXhvM3Q0eXBnMDlkeTA5b24wYTFwMDhvYmxqMHM5OWJ2cSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/axsN0Wx9AjwOJBvBLu/giphy.gif" alt="J'Isabelle Listening to music">
-            <figcaption>Listening to Music</figcaption>
-          </figure>
-          <figure class="card">
-            <img src="assets/img/hiking.jpg" alt="J'Isabelle hiking in the mountains">
-            <figcaption> Hiking </figcaption>
-          </figure>
+        <div class="row g-4 hobby-gallery">
+          <div class="col-md-4">
+            <figure class="card h-100">
+              <img src="assets/img/basketball.jpg" alt="J'Isabelle playing basketball">
+              <figcaption>Playing Basketball</figcaption>
+            </figure>
+          </div>
+          <div class="col-md-4">
+            <figure class="card h-100">
+              <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3cWdjYTI5bXhvM3Q0eXBnMDlkeTA5b24wYTFwMDhvYmxqMHM5OWJ2cSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/axsN0Wx9AjwOJBvBLu/giphy.gif" alt="J'Isabelle Listening to music">
+              <figcaption>Listening to Music</figcaption>
+            </figure>
+          </div>
+          <div class="col-md-4">
+            <figure class="card h-100">
+              <img src="assets/img/hiking.jpg" alt="J'Isabelle hiking in the mountains">
+              <figcaption> Hiking </figcaption>
+            </figure>
+          </div>
         </div>
-
+ 
         <h3 class="interests-heading">Interests</h3>
         <ul class="tag-list">
           <li>Data Analytics</li>
@@ -320,38 +344,43 @@
     <section id="contact" class="section">
       <div class="container">
         <h2><span class="section-number">06</span> Contact</h2>
-        <div class="grid-2">
-          <div class="card">
-            <h3>Let's Build Something Meaningful Together</h3>
-            <p>I'm always excited to connect with professionals, recruiters,
-              and organizations working on technology-driven solutions.
-              Whether it's an internship, collaboration,
-              or simply discussing ideas, I'd love to hear from you.</p>
-            <ul class="contact-list">
-              <li>Email: <a href="mailto:umuvandimwejisa02@gmail.com">umuvandimwejisa02@gmail.com</a></li>
-              <li>LinkedIn: <a href="https://www.linkedin.com/in/jisabelle-umuvandimwe/" target="_blank" rel="noopener">linkedin.com/in/jisabelle-umuvandimwe/</a></li>
-              <li>GitHub: <a href="https://github.com/UMUVANDIMWE-JIsabelle" target="_blank" rel="noopener">github.com/UMUVANDIMWE-JIsabelle</a></li>
-            </ul>
+       
+        <div class="row g-4">
+          <div class="col-md-6">
+            <div class="card h-100">
+              <h3>Let's Build Something Meaningful Together</h3>
+              <p>I'm always excited to connect with professionals, recruiters,
+                and organizations working on technology-driven solutions.
+                Whether it's an internship, collaboration,
+                or simply discussing ideas, I'd love to hear from you.</p>
+              <ul class="contact-list">
+                <li>Email: <a href="mailto:umuvandimwejisa02@gmail.com">umuvandimwejisa02@gmail.com</a></li>
+                <li>LinkedIn: <a href="https://www.linkedin.com/in/jisabelle-umuvandimwe/" target="_blank" rel="noopener">linkedin.com/in/jisabelle-umuvandimwe/</a></li>
+                <li>GitHub: <a href="https://github.com/UMUVANDIMWE-JIsabelle" target="_blank" rel="noopener">github.com/UMUVANDIMWE-JIsabelle</a></li>
+              </ul>
+            </div>
           </div>
-          <div class="card">
-            <h3>Send a message</h3>
-            <form action="#" method="post">
-              <label for="name">Name</label>
-              <input type="text" id="name" name="name" required>
-
-              <label for="email">Email</label>
-              <input type="email" id="email" name="email" required>
-
-              <label for="message">Message</label>
-              <textarea id="message" name="message" rows="4" required></textarea>
-
-              <button type="submit" class="btn">Send</button>
-            </form>
+          <div class="col-md-6">
+            <div class="card h-100">
+              <h3>Send a message</h3>
+              <form action="#" method="post">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required>
+ 
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+ 
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+ 
+                <button type="submit" class="btn">Send</button>
+              </form>
+            </div>
           </div>
         </div>
       </div>
     </section>
-
+    
   </main>
 
   <!--  FOOTER  -->
@@ -363,6 +392,27 @@
     <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
   </footer>
 
+  <!-- Project detail modal -->
+  <div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content modal-box">
+        <div class="modal-header">
+          <h3 class="modal-title" id="modalTitle"></h3>
+          <button type="button" class="modal-close" data-bs-dismiss="modal" aria-label="Close">&times;</button>
+        </div>
+        <div class="modal-body">
+          <p id="modalDescription"></p>
+          <h4>Key Features</h4>
+          <ul id="modalFeatures"></ul>
+          <h4>Technology Used</h4>
+          <ul class="tag-list small" id="modalTech"></ul>
+          <div id="modalGithubWrap"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="assets/js/script.js"></script>
 
 </body>
