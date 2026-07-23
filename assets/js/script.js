@@ -64,6 +64,20 @@ function typeLoop() {
 }
 typeLoop();
 
+// mobile menu toggle
+
+const siteNavEl = document.getElementById('siteNav');
+ 
+if (siteNavEl && window.bootstrap) {
+  const navCollapse = bootstrap.Collapse.getOrCreateInstance(siteNavEl, { toggle: false });
+ 
+  siteNavEl.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      if (window.innerWidth <= 640) navCollapse.hide();
+    });
+  });
+}
+
 
 // Fade-up tags
 const tagItems = document.querySelectorAll('.tag-list li');
