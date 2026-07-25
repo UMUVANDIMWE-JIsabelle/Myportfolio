@@ -25,11 +25,11 @@ This portfolio presents my background, education, skills, experience, and projec
 
 ## Built with
 
-- **HTML5** — semantic structure (`header`, `nav`, `main`, `section`, `article`, `figure`, `footer`)
-- **CSS3** — custom design system for color, typography, and spacing
-- **Bootstrap 5** — grid system, navbar and collapse, modal component
-- **JavaScript** — theme toggle, typing effect, project filtering, back-to-top button, modal content rendering
-- **Google Fonts** — Fraunces and Work Sans
+- **HTML5** : semantic structure (`header`, `nav`, `main`, `section`, `article`, `figure`, `footer`)
+- **CSS3** : custom design system for color, typography, and spacing
+- **Bootstrap** : grid system, navbar and collapse, modal component
+- **JavaScript** : theme toggle, typing effect, project filtering, back-to-top button,and populating project details in the popup modal
+- **Google Fonts** : Fraunces and Work Sans
 
 ## Features
 
